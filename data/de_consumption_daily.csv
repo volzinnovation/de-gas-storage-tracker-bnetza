@@ -1952,4 +1952,5 @@ date,consumption_gwh,slp_gwh,rlm_gwh,status,source
 2026-12-03,4118.911,1785.310,2333.601,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-04,5097.645,1816.376,3281.269,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-05,4017.592,1884.052,2133.540,preliminary,Trading Hub Europe AggregatedConsumptionData
-2026-12-06,2007.700,2007.700,0.000,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-06,4257.228,2007.700,2249.528,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-07,2071.595,2071.595,0.000,preliminary,Trading Hub Europe AggregatedConsumptionData
