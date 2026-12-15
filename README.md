@@ -32,7 +32,7 @@ python -m http.server 8765
 Stand aus `data/projections.csv`, letzter Lauf:
 
 ```text
-Projektion #Gasspeicher DE vom 2026-12-14
+Projektion #Gasspeicher DE vom 2026-12-15
 Fuellstand 45.17% am 2026-12-12
 Kritisches Minimum 20% (Entnahmerate bricht stark ein)
 
