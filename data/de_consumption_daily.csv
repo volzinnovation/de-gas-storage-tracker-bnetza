@@ -1947,12 +1947,12 @@ date,consumption_gwh,slp_gwh,rlm_gwh,status,source
 2026-11-28,4053.688,2181.577,1872.110,corrected,Trading Hub Europe AggregatedConsumptionData
 2026-11-29,4093.225,2120.321,1972.904,corrected,Trading Hub Europe AggregatedConsumptionData
 2026-11-30,4282.085,2037.833,2244.252,corrected,Trading Hub Europe AggregatedConsumptionData
-2026-12-01,4131.435,1969.346,2162.088,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-01,4131.471,1969.383,2162.088,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-02,4086.502,1864.727,2221.776,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-03,4118.911,1785.310,2333.601,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-04,4092.507,1816.376,2276.130,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-05,4017.586,1884.046,2133.540,preliminary,Trading Hub Europe AggregatedConsumptionData
-2026-12-06,4187.216,2008.345,2178.871,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-06,4187.313,2008.442,2178.871,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-07,4524.644,2071.603,2453.041,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-08,4328.257,2016.349,2311.908,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-09,3943.943,1864.553,2079.390,preliminary,Trading Hub Europe AggregatedConsumptionData
@@ -1964,4 +1964,5 @@ date,consumption_gwh,slp_gwh,rlm_gwh,status,source
 2026-12-15,3229.542,1481.540,1748.002,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-16,3105.129,1454.478,1650.652,preliminary,Trading Hub Europe AggregatedConsumptionData
 2026-12-17,3365.917,1469.257,1896.660,preliminary,Trading Hub Europe AggregatedConsumptionData
-2026-12-18,1474.866,1474.866,0.000,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-18,3194.291,1474.866,1719.426,preliminary,Trading Hub Europe AggregatedConsumptionData
+2026-12-19,1456.900,1456.900,0.000,preliminary,Trading Hub Europe AggregatedConsumptionData
